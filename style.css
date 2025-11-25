@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ffd6e8, #fff0f5, #ffe6f7);
+  height: 100vh;
+  overflow-x: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* main container */
+.container {
+  text-align: center;
+  padding: 20px;
+  position: relative;
+}
+
+.hero {
+  margin-bottom: 30px;
+}
+
+.glow {
+  font-family: 'Great Vibes', cursive;
+  color: #ff6fae;
+  font-size: 3rem;
+  text-shadow: 0 0 20px #ffb7d5, 0 0 40px #ff6fae;
+  animation: glowPulse 2.5s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+  0%, 100% { text-shadow: 0 0 20px #ffb7d5, 0 0 40px #ff6fae; }
+  50% { text-shadow: 0 0 30px #ff9bc2, 0 0 60px #ff4b91; }
+}
+
+.sub {
+  color: #ff73b3;
+  font-size: 1.1rem;
+  margin-top: 5px;
+}
+
+/* floating emojis */
+.floating span {
+  position: absolute;
+  font-size: 1.8rem;
+  animation: float 6s ease-in-out infinite;
+  opacity: 0.7;
+}
+.floating span:nth-child(1) { top: 15%; left: 10%; animation-delay: 0s; }
+.floating span:nth-child(2) { top: 25%; left: 80%; animation-delay: 2s; }
+.floating span:nth-child(3) { top: 70%; left: 20%; animation-delay: 4s; }
+.floating span:nth-child(4) { top: 50%; left: 60%; animation-delay: 6s; }
+.floating span:nth-child(5) { top: 85%; left: 40%; animation-delay: 8s; }
+
+@keyframes float {
+  0% { transform: translateY(0); opacity: 0.6; }
+  50% { transform: translateY(-20px); opacity: 1; }
+  100% { transform: translateY(0); opacity: 0.6; }
+}
+
+/* envelope + letter */
+.envelope-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.envelope {
+  width: 200px;
+  height: 130px;
+  background: #ff9ac9;
+  border-radius: 10px;
+  position: relative;
+  cursor: pointer;
+  transition: 0.4s;
+  box-shadow: 0 0 25px rgba(255, 105, 180, 0.3);
+}
+
+.envelope:hover {
+  transform: scale(1.05);
+}
+
+.flap {
+  width: 0;
+  height: 0;
+  border-left: 100px solid transparent;
+  border-right: 100px solid transparent;
+  border-bottom: 70px solid #ff69b4;
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 10px 10px 0 0;
+}
+
+.seal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2rem;
+}
+
+/* Letter content */
+.letter {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 105, 180, 0.3);
+  padding: 30px;
+  width: 350px;
+  max-height: 550px;
+  overflow-y: auto;
+  margin-top: 15px;
+  animation: fadeIn 1s ease forwards;
+}
+
+.hidden {
+  display: none;
+}
+
+h2 {
+  color: #ff64b0;
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.2rem; /* том болгосон */
+  margin-bottom: 12px;
+}
+
+#letterText {
+  color: #444;
+  line-height: 1.8; /* уншихад амархан */
+  font-size: 1.1rem; /* арай том болгосон */
+  text-align: left;
+}
+
+.sign {
+  margin-top: 15px;
+  color: #ff64b0;
+  font-weight: 600;
+}
+
+.sticker-row {
+  font-size: 1.8rem;
+  margin-top: 10px;
+}
+
+.btn {
+  background: #ff7ab5;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  margin: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ff9ac9;
+  transform: scale(1.1);
+}
+
+.music {
+  margin-top: 15px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.foot {
+  margin-top: 20px;
+  font-size: 1rem;
+  color: #ff73b3;
+  text-shadow: 0 0 10px #ffb9d5;
+}
+
+/* fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
